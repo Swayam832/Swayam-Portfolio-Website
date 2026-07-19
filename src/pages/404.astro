@@ -1,0 +1,17 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+<Layout title="404 — Not Found | Swayam Shinde">
+  <section class="err">
+    <div class="wrap" style="text-align:center">
+      <h1 class="mono"><span style="color:var(--red)">error:</span> 404_page_not_found</h1>
+      <p style="color:var(--muted);margin:16px 0 28px">The path you requested doesn't exist on this server.</p>
+      <a href="/" class="btn">cd ~/home</a>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .err { padding: 140px 0; }
+  h1 { font-size: clamp(1.4rem, 3.5vw, 2.2rem); color: #e8f1f8; }
+</style>

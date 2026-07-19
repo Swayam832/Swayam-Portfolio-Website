@@ -1,0 +1,52 @@
+---
+const certs = [
+  {
+    title: 'Oracle Cloud Infrastructure 2025 Certified DevOps Professional',
+    issued: 'Sep 2025',
+    valid: 'Sep 2027',
+  },
+  {
+    title: 'Oracle Cloud Infrastructure 2025 Certified Networking Professional',
+    issued: 'Oct 2025',
+    valid: 'Oct 2027',
+  },
+];
+---
+<section id="certs" class="alt">
+  <div class="wrap">
+    <span class="kicker">sudo cat /etc/credentials</span>
+    <h2 class="section-title">Certifications <span class="accent">[verified]</span></h2>
+    <p class="section-sub">Professional-level Oracle Cloud Infrastructure certifications, earned in 2025.</p>
+    <div class="grid">
+      {certs.map((c) => (
+        <div class="cert">
+          <div class="badge mono">OCI</div>
+          <div>
+            <h3>{c.title}</h3>
+            <div class="issuer mono">Oracle · issued {c.issued}</div>
+            <span class="validity mono">✓ valid through {c.valid}</span>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .alt { background: var(--bg-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 18px; }
+  .cert {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+    padding: 26px; display: flex; gap: 18px; align-items: flex-start; transition: 0.25s;
+  }
+  .cert:hover { transform: translateY(-3px); border-color: var(--green-dim); box-shadow: var(--glow); }
+  .badge {
+    width: 54px; height: 54px; flex-shrink: 0; border-radius: 8px;
+    background: linear-gradient(135deg, #d9432f, #8a1d10);
+    display: flex; align-items: center; justify-content: center;
+    color: #fff; font-weight: 800; font-size: 0.8rem;
+  }
+  .cert h3 { font-size: 0.95rem; color: #e8f1f8; line-height: 1.45; margin-bottom: 6px; }
+  .issuer { font-size: 0.76rem; color: var(--muted); }
+  .validity { display: inline-block; margin-top: 10px; font-size: 0.72rem; color: var(--green); border: 1px solid var(--green-dim); padding: 3px 10px; border-radius: 4px; }
+</style>

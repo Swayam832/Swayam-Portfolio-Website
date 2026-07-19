@@ -1,0 +1,90 @@
+---
+---
+<section id="services" class="alt">
+  <div class="wrap">
+    <span class="kicker">ls ./services --all</span>
+    <h2 class="section-title">Freelance cloud &amp; DevOps services, <span class="accent">built around your stack.</span></h2>
+    <p class="section-sub">From first deployment to ongoing optimization — practical, well-documented work your team can maintain long after the engagement ends.</p>
+    <div class="cards">
+
+      <div class="card">
+        <div class="icon" aria-hidden="true">
+          <!-- server rack icon -->
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <rect x="3" y="3" width="18" height="5.5" rx="1"/><rect x="3" y="9.5" width="18" height="5.5" rx="1"/><rect x="3" y="16" width="18" height="5.5" rx="1"/>
+            <circle cx="6.5" cy="5.75" r="0.9" fill="var(--green)" stroke="none"/><circle cx="6.5" cy="12.25" r="0.9" fill="var(--green)" stroke="none"/><circle cx="6.5" cy="18.75" r="0.9" fill="var(--amber)" stroke="none"/>
+            <path d="M15 5.75h3.5M15 12.25h3.5M15 18.75h3.5"/>
+          </svg>
+        </div>
+        <div class="cmd mono"><span class="prompt">$</span> terraform apply</div>
+        <h3>Cloud Infrastructure Setup</h3>
+        <p>Design and deployment of secure, scalable environments on OCI and AWS — compute, storage, IAM, and monitoring done right from day one.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon" aria-hidden="true">
+          <!-- cloud with cost gauge icon -->
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/>
+            <path d="M12 12v5M10 14.5l2 2 2-2" stroke="var(--green)"/>
+          </svg>
+        </div>
+        <div class="cmd mono"><span class="prompt">$</span> kubectl top nodes</div>
+        <h3>Cloud Cost Optimization</h3>
+        <p>Bill audits, rightsizing, and smart local-vs-cloud execution strategies — the same thinking behind my Cloud Cost Optimizer project.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon" aria-hidden="true">
+          <!-- pipeline icon -->
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <circle cx="5" cy="6" r="2.4"/><circle cx="19" cy="6" r="2.4"/><circle cx="12" cy="18" r="2.4"/>
+            <path d="M7.2 7.2l3.2 8M16.8 7.2l-3.2 8M7.4 6h9.2"/>
+            <circle cx="12" cy="18" r="0.9" fill="var(--green)" stroke="none"/>
+          </svg>
+        </div>
+        <div class="cmd mono"><span class="prompt">$</span> git push origin prod</div>
+        <h3>DevOps &amp; CI/CD Automation</h3>
+        <p>Pipelines, containerization, and release automation so your team ships faster with fewer 2 a.m. incidents. OCI DevOps Professional certified.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon" aria-hidden="true">
+          <!-- network globe icon -->
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M3 12h18M12 3a14 14 0 0 1 3.5 9A14 14 0 0 1 12 21a14 14 0 0 1-3.5-9A14 14 0 0 1 12 3z"/>
+            <circle cx="12" cy="12" r="1.2" fill="var(--green)" stroke="none"/>
+          </svg>
+        </div>
+        <div class="cmd mono"><span class="prompt">$</span> ping -c4 your.cloud</div>
+        <h3>Cloud Networking</h3>
+        <p>VCNs, load balancing, DNS, VPNs, and hybrid connectivity — architected and troubleshot by an OCI Certified Networking Professional.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+  .alt { background: var(--bg-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+  .card {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+    padding: 26px; transition: 0.25s; position: relative; overflow: hidden;
+  }
+  .card::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+    background: linear-gradient(90deg, var(--green), transparent); opacity: 0; transition: 0.25s;
+  }
+  .card:hover { transform: translateY(-4px); border-color: var(--green-dim); box-shadow: var(--glow); }
+  .card:hover::before { opacity: 1; }
+  .icon {
+    width: 52px; height: 52px; border-radius: 10px; color: var(--green);
+    background: rgba(0, 255, 156, 0.06); border: 1px solid var(--green-dim);
+    display: flex; align-items: center; justify-content: center; margin-bottom: 16px;
+  }
+  .cmd { font-size: 0.72rem; color: var(--muted); margin-bottom: 12px; }
+  .card h3 { font-size: 1rem; color: #e8f1f8; margin-bottom: 8px; }
+  .card p { font-size: 0.88rem; color: var(--muted); }
+</style>
