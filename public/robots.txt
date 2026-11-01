@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://swayam832.github.io/sitemap-index.xml
