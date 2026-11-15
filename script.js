@@ -6,7 +6,7 @@ const CONFIG = {
   links: {
     github: "https://github.com/Swayam832",
     linkedin: "https://www.linkedin.com/in/swayam-shinde-896452213/",
-    resume: "https://drive.google.com/file/d/1JjE1sFEMgdArVg1P-MB4eG-tcEcegHN6/view?usp=sharing",
+    resume: "https://drive.google.com/file/d/1MKZpVyGa5pqmFtiqjqPZIwJLHCwkvw9m/view?usp=sharing",
   },
   projects: [
     {
@@ -48,6 +48,12 @@ const CONFIG = {
   ],
   lab: [
     {
+      when: "Oct 2026",
+      title: "IoT plant monitor — boiler sensors, live, locked down",
+      text: "Plant equipment streamed sensor data over an open MQTT broker with no history, no sanity checks and no alarms. I designed the HLD, LLD and database and built the MQTT broker, ingestor, PostgreSQL store, API and a React dashboard with live readings, history charts and alarms — secured with segmented Docker networks, hardened containers, per-device MQTT ACLs and TLS, and configurable out-of-range limits.",
+      stack: ["react", "postgresql", "docker"],
+    },
+    {
       when: "Jan 2026 — Mar 2026",
       title: "CloudBrain — the dashboard that hunts down wasted AWS money",
       text: "Real-time AWS cost optimizer in Python & Flask. Spots idle instances, analyses reserved instances and compares regions — surfacing up to 70% in potential savings, with automated anomaly detection and scheduling.",
@@ -60,11 +66,12 @@ const CONFIG = {
       role: "Executive Trainee",
       org: "TKIL Industries (formerly thyssenkrupp Industries India) · Pimpri Chinchwad",
       points: [
-        "Deploy and monitor containerized services on AWS ECS and Fargate for enterprise applications.",
-        "Work across AWS VPC and Azure VNet, supporting cross-cloud connectivity between AWS and Azure.",
-        "Assist with Azure AD / Microsoft Entra ID administration and hybrid identity management.",
-        "Support ISO 27001 and SOC 2 controls, cloud security and cost-optimization initiatives.",
-        "Automate infrastructure and monitoring with Bash, PowerShell and Python; maintain Windows Server, AD and DNS/DHCP.",
+        "Administer Windows and Linux servers and VMware ESXi hosts through vCenter — create VMs, allocate resources, manage snapshots and monitor performance.",
+        "Manage HPE servers and storage: iLO remote management, hardware troubleshooting, and SAN, RAID, LUN and WWN tasks.",
+        "Support switches, firewalls, VLANs and DNS; troubleshoot connectivity across on-premises and cloud networks.",
+        "Run backup and recovery with Veeam and other tools; monitor alerts and performance, handle incidents and resolve tickets.",
+        "Automate routine and scheduled tasks with PowerShell, Python and Bash; maintain Active Directory, DNS and DHCP.",
+        "Support AWS ECS & Fargate, AWS VPC ↔ Azure VNet connectivity, Microsoft Entra ID, ISO 27001 / SOC 2 controls and cloud cost optimization.",
       ],
     },
     {
@@ -72,9 +79,8 @@ const CONFIG = {
       role: "Cloud Support Engineer — Internship",
       org: "Minimasters Web & IT Solutions · Pune",
       points: [
-        "Supported AWS infrastructure — deployment, configuration and monitoring across EC2, S3 and related services.",
-        "Monitored health and performance with CloudWatch, resolving issues to keep uptime high.",
-        "Wrote Python and SQL scripts for monitoring, data queries and day-to-day automation.",
+        "Supported AWS infrastructure (EC2, S3 and related services) — deployment, configuration and CloudWatch monitoring to maintain uptime.",
+        "Used Python and SQL for monitoring scripts, data queries and infrastructure automation.",
       ],
     },
   ],
@@ -90,8 +96,10 @@ const SKILLS = [
   { name: "Cloud Platforms", items: [["AWS", "amazonwebservices"], ["Microsoft Azure", "azure"], ["Oracle Cloud (OCI)", "oracle"], ["Google Cloud", "googlecloud"], ["EC2 · S3 · Lambda", null], ["CloudWatch", null], ["ECS · Fargate", null]] },
   { name: "Containers & CI/CD", items: [["Docker", "docker"], ["Kubernetes", "kubernetes"], ["Jenkins", "jenkins"], ["Git", "git"], ["GitHub", "github"], ["GitLab", "gitlab"], ["CI/CD Pipelines", null]] },
   { name: "Scripting & Automation", items: [["Python (Boto3)", "python"], ["Bash", "bash"], ["PowerShell", "powershell"], ["SQL", "mysql"]] },
-  { name: "Systems & Servers", items: [["Linux", "linux"], ["Windows Server", "windows11"], ["Nginx", "nginx"], ["Apache", "apache"], ["Active Directory", null], ["DNS · DHCP", null], ["Group Policy", null]] },
-  { name: "Cloud Networking", items: [["AWS VPC", null], ["Azure VNet", null], ["OCI VCN", null], ["TCP/IP", null], ["OSPF · EIGRP · RIP", null], ["VLAN · NAT · ACL", null], ["VPN", null]] },
+  { name: "Servers & Virtualization", items: [["Windows Server", "windows11"], ["Linux", "linux"], ["VMware ESXi", null], ["vCenter", null], ["VMs · Snapshots", null], ["Active Directory", null], ["Group Policy", null], ["Nginx", "nginx"], ["Apache", "apache"]] },
+  { name: "Storage & Hardware", items: [["HPE Servers", null], ["HPE Storage", null], ["iLO", null], ["SAN", null], ["RAID", null], ["LUN · WWN", null], ["Hardware Troubleshooting", null]] },
+  { name: "Networking", items: [["Switches", null], ["Firewalls", null], ["AWS VPC", null], ["Azure VNet", null], ["OCI VCN", null], ["TCP/IP", null], ["DNS · DHCP", null], ["OSPF · EIGRP · RIP", null], ["VLAN · NAT · ACL", null], ["VPN", null]] },
+  { name: "Backup, Monitoring & Support", items: [["Veeam", null], ["Backup & Restore", null], ["Data Recovery", null], ["Infrastructure Monitoring", null], ["Alerts & Performance", null], ["Incident Management", null], ["Ticket Resolution", null]] },
   { name: "Identity, Security & Compliance", items: [["Microsoft Entra ID", "azure"], ["Hybrid Identity", null], ["ISO 27001", null], ["SOC 2", null], ["Cloud Security", null], ["Cost Optimization", null]] },
   { name: "Programming Languages", items: [["C", "c"], ["C++", "cplusplus"], ["Java", "java"], ["Python", "python"], ["JavaScript", "javascript"], ["TypeScript", "typescript"], ["PHP", "php"], ["C#", "csharp"], ["Ruby", "ruby"], ["Swift", "swift"]] },
   { name: "Frontend / Web", items: [["HTML5", "html5"], ["CSS3", "css3"], ["Sass", "sass"], ["Bootstrap", "bootstrap"], ["Tailwind CSS", "tailwindcss"], ["React", "react"], ["Next.js", "nextjs"], ["Angular", "angular"], ["Vue.js", "vuejs"]] },
